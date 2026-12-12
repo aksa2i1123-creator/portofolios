@@ -1,0 +1,31 @@
+:root {
+  --coral: #F54D42;
+  --orange: #FF8356;
+  --yellow: #FFCD00;
+
+  --ink: #171717;
+  --paper: #F5F5F1;
+  --white: #FFFEFA;
+
+  --line: rgba(23, 23, 23, 0.14);
+}
+
+h4.footer-link-dialougue{
+    color: var(--ink);
+    font-size: 100px;
+}
+a.footer-link{
+    transition: ease-in-out 200ms;
+    text-decoration: none;
+    color: var(--ink);
+    font-size: x-large;
+    margin-left: 30px;
+}
+a.footer-link:hover{
+    color: var(--coral);
+}
+.footer-logo{
+    font-size: 50px;
+    margin: 10px;
+    margin-left: 1365px;
+}

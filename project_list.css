@@ -19,5 +19,16 @@
 }
 
 .project-box{
-    
+    background-color: transparent;
+    border: 3px var(--ink) solid;
+    border-radius: 10px;
+}
+.project-wrap{
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr ;
+    grid-template-rows:1fr 1fr ;
+    gap: 100px;
+    padding: 20px;
+    justify-content: space-evenly;
+    height: 500px;
 }
